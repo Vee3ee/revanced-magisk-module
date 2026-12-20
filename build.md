@@ -11,4 +11,4 @@ Patches: bearinmindcat/morphe-patches/patches-2.10.5.mpp
 Patches: SysAdminDoc/HushMessenger/patches-0.33.0.mpp  
 [Changelog](https://github.com/SysAdminDoc/HushMessenger/releases/tag/v0.33.0)
 
-CLI: MorpheApp/morphe-desktop/morphe-desktop-2.7.0-all.jar    
+CLI: MorpheApp/morphe-desktop/morphe-desktop-2.8.0-all.jar    
